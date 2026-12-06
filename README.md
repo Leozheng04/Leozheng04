@@ -2,7 +2,7 @@
 
 I'm a computer science student interested in full-stack development, mobile apps, and machine learning.
 
-Future goals: Excel, VBA, and R 
+I'm also minoring in mathematics. My coursework includes Calculus I–III and probability, and I’m interested in how probability connects to machine learning and actuarial science.
 
 <a href="https://github.com/Leozheng04?tab=repositories">
   <img
